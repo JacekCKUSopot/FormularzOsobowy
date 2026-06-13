@@ -35,7 +35,7 @@ public class FormularzOsobowy extends JFrame {
             public void actionPerformed(ActionEvent e) {
                 String imie = txtImie.getText();
                 String nazwisko = txtNazwisko.getText();
-                lblWynik.setText(imie + nazwisko);
+                lblWynik.setText(imie + " " + nazwisko);
             }
         });
 
